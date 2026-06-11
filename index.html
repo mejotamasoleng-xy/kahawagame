@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAHAWA BUI: SECOND CHANCE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+    <div id="ui-container">
+        <!-- Landing Page -->
+        <div id="landing-page" class="pixel-box">
+            <h1>KAHAWA BUI: SECOND CHANCE</h1>
+            <p class="tagline">"Setiap cangkir kopi membawa cerita. Setiap orang berhak mendapatkan kesempatan kedua."</p>
+            <p class="description">
+                Kahawa Bui adalah media promosi, edukasi, dan storytelling untuk sebuah kafe unik di Lapas Kelas IIB Dompu. 
+                Di sini, Anda dapat menjelajahi area kafe dan mengenal tim barista kami yang luar biasa.
+            </p>
+            <div class="button-group">
+                <button id="btn-explore" class="pixel-btn">Jelajahi Kahawa Bui</button>
+                <button id="btn-menu" class="pixel-btn">Lihat Menu</button>
+                <button id="btn-info" class="pixel-btn">Informasi Lokasi</button>
+            </div>
+        </div>
+
+        <!-- Menu Overlay (Initially Hidden) -->
+        <div id="menu-overlay" class="pixel-box hidden">
+            <button class="close-btn pixel-btn">X</button>
+            <h2>Menu Kahawa Bui</h2>
+            <div id="menu-content"></div>
+        </div>
+
+        <!-- Info Overlay (Initially Hidden) -->
+        <div id="info-overlay" class="pixel-box hidden">
+            <button class="close-btn pixel-btn">X</button>
+            <h2>Informasi Lokasi</h2>
+            <p><strong>Lokasi:</strong> Lapas Kelas IIB Dompu</p>
+            <p><strong>Jam Operasional:</strong> Senin – Jumat, 09.00 – 17.00 WITA</p>
+            <p><strong>WhatsApp:</strong> +62 822-3530-9323</p>
+        </div>
+
+        <!-- Dialogue Box (For Game) -->
+        <div id="dialogue-box" class="pixel-box hidden">
+            <h3 id="dialogue-name"></h3>
+            <p id="dialogue-text"></p>
+            <span class="press-e">Tekan E atau Ketuk untuk lanjut</span>
+        </div>
+
+        <!-- Achievement Notification -->
+        <div id="achievement-notif" class="pixel-box hidden">
+            <p>Achievement Unlocked!</p>
+            <h3 id="achievement-title"></h3>
+        </div>
+    </div>
+
+    <div id="game-container"></div>
+
+    <script src="game.js"></script>
+</body>
+</html>
